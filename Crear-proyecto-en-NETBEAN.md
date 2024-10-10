@@ -1,4 +1,4 @@
-# **My Primer Proyecto**
+# **Mi Primer Proyecto**
 
 Pasos para crear un proyecto en **NEATBEANS** son los siguientes:
 

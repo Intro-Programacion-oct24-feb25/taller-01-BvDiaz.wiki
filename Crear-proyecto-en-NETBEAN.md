@@ -50,3 +50,15 @@ Le damos click en `Finish`
 Nos ubicamos en la linea de codigo 17
 
 ![image](https://github.com/user-attachments/assets/e3aa0afb-5292-4ab2-be26-27126ef03473)
+
+## 9. Nueve:
+
+Escribimos "Sy" y buscamos el siguiente codigo y en las comillas escribimos `Hola Mundo`
+
+![image](https://github.com/user-attachments/assets/43df83f4-7ccf-426d-afe1-a664c87f381d)
+
+## 10. Diez:
+
+Una vez coloquemos el texto le damos en Run Project y listo.
+
+![image](https://github.com/user-attachments/assets/67633986-af0f-4a5e-adcd-23422c2628cf)

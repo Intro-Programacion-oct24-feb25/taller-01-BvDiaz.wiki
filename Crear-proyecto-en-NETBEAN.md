@@ -27,9 +27,20 @@ Nos ubicamos en el apartado `Java With Ant`
 
 ![image](https://github.com/user-attachments/assets/25749e44-b8a9-41f2-8f4b-d68eb4d46ab6)
 
-5. Cinco:
+## 5. Cinco:
 
-Dentro nos vamos a **Java Application** y damos click en `Next`
+Dentro nos vamos a **Java Application** y luego damos click en `Next`
 
+![image](https://github.com/user-attachments/assets/61baa797-841c-4267-8e49-6f14a7c6a2d8)
 
+## 6. Seis: 
 
+Le damos un nombre a nuestro proyecto
+
+![image](https://github.com/user-attachments/assets/51fd31f4-9f02-452d-b8d3-d3169202c481)
+
+## 7. Siete: 
+
+Le damos click en `Finish`
+
+![image](https://github.com/user-attachments/assets/88e6c0d1-da1d-4e4b-b6fd-0a626a645b58)

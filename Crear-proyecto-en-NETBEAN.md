@@ -44,3 +44,9 @@ Le damos un nombre a nuestro proyecto
 Le damos click en `Finish`
 
 ![image](https://github.com/user-attachments/assets/88e6c0d1-da1d-4e4b-b6fd-0a626a645b58)
+
+## 8. Ocho:
+
+Nos ubicamos en la linea de codigo 17
+
+![image](https://github.com/user-attachments/assets/e3aa0afb-5292-4ab2-be26-27126ef03473)

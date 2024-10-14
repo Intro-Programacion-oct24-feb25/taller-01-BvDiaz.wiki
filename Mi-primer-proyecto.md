@@ -1,6 +1,3 @@
-# Creacion de un proyecto en **NETBEANS **
-1. UNO:
-2. DOS:
 # INSTALACIÓN Y CONFIGURACIÓN DEL ENTORNO DE TRABAJO **(JAVA, NETBEANS, PYTHON/SUBLIMITEXT)**
 ## 1. UNO:
 Primero en la pagina de JAVA nos dirigimos al apartado para descargar en windows o la maquina que poseemos.
